@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Radr</title>
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --card: #131822;
+      --text: #e6ebf2;
+      --muted: #9aa7b8;
+      --accent: #3b82f6;
+      --border: #242d3d;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 18px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      background: var(--bg);
+      color: var(--text);
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 32px 28px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.9rem;
+      line-height: 1.25;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 24px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 1.22rem;
+      color: #ffffff;
+    }
+    p, li { color: var(--text); }
+    ul { padding-left: 20px; margin: 8px 0 16px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .notice {
+      background: rgba(59, 130, 246, 0.1);
+      border-left: 3px solid var(--accent);
+      padding: 12px 14px;
+      border-radius: 6px;
+      color: var(--text);
+      margin: 16px 0;
+    }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy for Radr</h1>
+    <div class="meta">
+      <strong>Effective Date:</strong> January 1, 2027 &nbsp;|&nbsp;
+      <strong>App:</strong> Radr (Mandates &amp; CAS Tracker) &nbsp;|&nbsp;
+      <strong>Developer:</strong> [YOUR_NAME_OR_ENTITY]
+    </div>
+
+    <div class="notice">
+      <strong>Summary:</strong> Radr is an independent utility app that helps you locate official bank SI Hub /
+      e-mandate portals, follow UPI AutoPay guides, and organize Consolidated Account Statements (CAS). We do not
+      sell your personal data, and we do not ask for your banking passwords, UPI PINs, or OTPs inside the app.
+    </div>
+
+    <h2>1. Scope &amp; Disclaimer</h2>
+    <p>
+      This Privacy Policy explains how <strong>Radr</strong> handles information when you use our Android application.
+      Radr is an independent utility and is not affiliated with, endorsed by, or an official service of the Reserve
+      Bank of India (RBI), NPCI, any bank or card issuer, CAMS, KFintech, MFCentral, NSDL, or CDSL.
+    </p>
+
+    <h2>2. Information We Process</h2>
+    <ul>
+      <li><strong>CAS Statements &amp; Financial Files (On-Device):</strong> If you choose to import or inspect a CAS PDF
+      from portals such as MFCentral, CAMS, KFintech, NSDL, or CDSL, file selection and processing are designed to
+      remain on your device unless you explicitly export or share them. <em>[Update this if your app uploads PDFs to a
+      backend server.]</em></li>
+      <li><strong>Portal Preferences &amp; App State:</strong> Basic UI state (such as selected banks, guides viewed, or
+      local preferences) may be stored locally on your device.</li>
+      <li><strong>Support Communications:</strong> If you email us for help, we receive your email address and the
+      contents of your message so we can respond.</li>
+      <li><strong>Diagnostics &amp; Crash Data (If Enabled):</strong> If you use builds containing analytics or crash
+      reporting SDKs (for example, Google Play / Firebase), technical metadata such as device model, OS version, app
+      version, and stack traces may be processed to maintain stability.</li>
+    </ul>
+
+    <h2>3. Information We Do Not Collect Inside Radr</h2>
+    <p>
+      You should never enter net-banking passwords, card CVVs, UPI PINs, or one-time passwords (OTPs) into Radr. All
+      mandate cancellations, OTP verifications, and statement downloads take place on the respective third-party portals.
+    </p>
+
+    <h2>4. Third-Party Portals &amp; Allowlisted Links</h2>
+    <p>
+      Radr provides links and guidance to external portals (including bank SI Hub pages, NPCI resources, and CAS
+      portals). Our in-app link guard checks for HTTPS and allowlisted domains, but once you navigate to an external
+      website or UPI app, that service's own privacy policy and terms govern your activity. Portal URLs and issuer
+      domains can change over time.
+    </p>
+
+    <h2>5. How We Use Information</h2>
+    <ul>
+      <li>Provide mandate cancellation guides, CAS import instructions, and local app functionality.</li>
+      <li>Improve reliability, security, and compatibility across Android devices.</li>
+      <li>Respond to support requests and comply with applicable legal obligations.</li>
+    </ul>
+
+    <h2>6. Data Sharing, Retention &amp; Security</h2>
+    <p>
+      We do not sell your personal information. Local data remains on your device until you clear app storage or
+      uninstall Radr. Support emails are retained only as long as reasonably needed to resolve your inquiry or meet
+      legal requirements. We use reasonable technical safeguards, though no transmission or storage method is 100%
+      guaranteed to be immune from risk.
+    </p>
+
+    <h2>7. Your Rights &amp; Choices (Including India DPDP Act)</h2>
+    <p>
+      Depending on your jurisdiction—including India's Digital Personal Data Protection (DPDP) framework—you may
+      request access, correction, or deletion of personal data we hold (such as support correspondence), or withdraw
+      consent where applicable, by contacting us below. You can also clear local app data anytime in Android
+      <strong>Settings &gt; Apps &gt; Radr &gt; Storage</strong>.
+    </p>
+
+    <h2>8. Children's Privacy</h2>
+    <p>
+      Radr is intended for adults (18+) and is not directed to children under 13 (or the applicable age of digital
+      consent in your region). We do not knowingly collect personal information from children.
+    </p>
+
+    <h2>9. Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. Changes will be reflected by updating the Effective Date
+      at the top of this page.
+    </p>
+
+    <h2>10. Contact Us</h2>
+    <p>
+      For privacy questions or requests, contact:<br />
+      <strong>Email:</strong> <a href="mailto:inficorpservices@gmail.com">inficorpservices@gmail.com</a><br />
+      <strong>Address:</strong> Bangalore, KA, India
+    </p>
+
+    <footer>
+      The Radr app also has this page.
+    </footer>
+  </main>
+</body>
+</html>
